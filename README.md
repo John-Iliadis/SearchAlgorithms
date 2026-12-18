@@ -1,12 +1,17 @@
 # High-distinction project implemented for COS30019.
 
-Given a 2D grid as input, the program will attempt to find a solution with a specified search method.
+- A project for implementing various search algorithms for traversing a 2D grid.
+- Given a starting position, the goal is to search for all target cells.
+- The grid consists of obstacles and blocked paths.
+- The agent can take a step for a cost of 1, or can make jumps to cross obstacles.
+- However, the cost of jumps is exponential: f(n) = 2 ^ (n - 1), where n is the size of the jump.
 
 The following search algorithms have been implemented:
 - Breadth first search
 - Depth first search
 - Iterative deepening search
-- Uniform cost search
+- Dijkstra's
+- Greedy search
 - A* search
 - Bidirectional A* search
 
@@ -18,7 +23,7 @@ The search method can be one of [bfs, dfs, cus1 (for iterative deepening), ucs, 
 
 ## Example input file
 
-**Problem:**
+**Problem example:**
 
 ```python
 [6, 11]  # rows, columns
@@ -38,6 +43,10 @@ The search method can be one of [bfs, dfs, cus1 (for iterative deepening), ucs, 
 
 <br>
 
-**Problem visualization:**
+## Problem visualization: 
 
-![problem](problem.PNG)
+- Red is the initial position.
+- Green are the targets.
+- Gray are the obstacles.
+
+![problem](problem.jpg)
